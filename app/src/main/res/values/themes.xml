@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.QuickDL" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#7c3aed</item>
+        <item name="colorOnPrimary">#ffffff</item>
+        <item name="colorSecondary">#06b6d4</item>
+        <item name="android:statusBarColor">#08070d</item>
+        <item name="android:navigationBarColor">#08070d</item>
+        <item name="android:windowBackground">#08070d</item>
+    </style>
+</resources>
