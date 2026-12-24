@@ -2,7 +2,8 @@ name: Build QuickDL Android APK
 
 on:
   push:
-    branches: [ main ]
+    branches:
+      - main
   workflow_dispatch:
 
 jobs:
@@ -10,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-     - name: Checkout repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Set up JDK 17
